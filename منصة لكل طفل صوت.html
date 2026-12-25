@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لكل طفل صوت | نموذج أولي</title>
+<style>
+:root{--navy:#173b59;--blue:#286b91;--teal:#55b9b0;--mint:#e8f6f3;--gold:#f4c96b;--pink:#f5eaf0;--ink:#203342;--muted:#71818b;--paper:#f6f9fb;--white:#fff;--line:#e3ebef;--shadow:0 12px 35px #173b5910}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:Tahoma,"Arial",sans-serif;color:var(--ink);line-height:1.65}button,input{font:inherit}button{cursor:pointer;border:0}.shell{max-width:1200px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--white);padding:16px 20px;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:var(--navy);display:grid;place-items:center;color:white;font-size:25px}.brand h1{font-size:20px;margin:0;color:var(--navy)}.brand small{color:var(--muted)}.top-actions{display:flex;gap:8px;align-items:center}.pill{background:var(--mint);color:#246c69;padding:7px 13px;border-radius:99px;font-size:12px;font-weight:bold}.role{border:1px solid var(--line);background:white;border-radius:12px;padding:9px 12px;color:var(--navy)}.hero{margin:20px 0;background:linear-gradient(115deg,#173b59,#286b91);border-radius:26px;padding:28px;color:white;display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:15px;overflow:hidden}.hero h2{font-size:clamp(25px,4vw,38px);line-height:1.35;margin:0 0 10px}.hero p{color:#e0eef5;margin:0 0 18px;max-width:650px}.hero-art{font-size:100px;text-align:center;filter:drop-shadow(0 10px 8px #001b3340)}.btn{padding:11px 17px;border-radius:13px;font-weight:bold}.btn.gold{background:var(--gold);color:#493a17}.btn.light{background:white;color:var(--navy)}.layout{display:grid;grid-template-columns:245px 1fr;gap:18px}.sidebar,.panel{background:white;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}.sidebar{padding:13px;height:max-content;position:sticky;top:12px}.navbtn{display:flex;width:100%;text-align:right;align-items:center;gap:11px;padding:12px;border-radius:13px;background:transparent;color:var(--ink);margin:3px 0}.navbtn span{font-size:20px;width:28px;text-align:center}.navbtn.active,.navbtn:hover{background:var(--mint);color:#176c68;font-weight:bold}.side-note{margin:16px 5px 4px;background:#fff7e7;border-radius:14px;padding:12px;font-size:12px;color:#705821}.content{min-width:0}.panel{padding:22px;margin-bottom:17px}.welcome{display:flex;justify-content:space-between;gap:12px;align-items:center}.welcome h2{margin:0;color:var(--navy);font-size:25px}.muted{color:var(--muted);font-size:14px}.section-title{margin:0 0 4px;color:var(--navy);font-size:21px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:16px}.feature{border:1px solid var(--line);border-radius:18px;padding:17px;text-align:right;background:#fff;transition:.2s;min-height:145px}.feature:hover{transform:translateY(-2px);box-shadow:var(--shadow)}.feature .ico{font-size:29px}.feature h3{margin:7px 0 2px;color:var(--navy);font-size:16px}.feature p{margin:0;color:var(--muted);font-size:13px}.feature.blue{background:#edf5fb}.feature.pink{background:#fcf1f5}.feature.yellow{background:#fff8e9}.feature.green{background:#eff9f4}.feature.purple{background:#f5f0fc}.feature.teal{background:#edf8f7}.two{display:grid;grid-template-columns:1fr 1fr;gap:15px}.emotion-grid,.need-grid,.sign-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.choice{background:#f7fafb;border:1px solid var(--line);border-radius:15px;padding:14px 8px;text-align:center;color:var(--ink)}.choice:hover,.choice.selected{border:2px solid var(--teal);background:var(--mint)}.choice .big{font-size:29px;display:block}.choice strong{display:block;font-size:14px}.choice small{color:var(--muted)}.message{background:#eff8f7;border:1px solid #cde8e4;border-radius:16px;padding:14px;margin-top:15px;display:flex;align-items:center;justify-content:space-between;gap:12px}.message strong{color:#176c68}.message button{background:var(--navy);color:white;border-radius:10px;padding:9px 13px}.sign-card{background:#f7fafb;border:1px solid var(--line);border-radius:15px;padding:12px;text-align:center}.sign-card .hand{font-size:37px}.sign-card b{display:block;color:var(--navy)}.sign-card small{color:var(--muted)}.lesson{border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:12px}.lesson button{background:var(--mint);color:#176c68;padding:8px 12px;border-radius:10px}.progress{height:9px;background:#edf1f3;border-radius:20px;overflow:hidden;margin:9px 0}.progress i{display:block;height:100%;background:var(--teal);width:62%}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#f6f9fb;border-radius:15px;padding:15px}.stat b{font-size:24px;color:var(--navy);display:block}.stat small{color:var(--muted)}.table{width:100%;border-collapse:collapse;margin-top:10px}.table td,.table th{text-align:right;padding:12px;border-bottom:1px solid var(--line);font-size:13px}.table th{color:var(--muted);font-weight:normal}.tag{font-size:11px;border-radius:99px;padding:4px 9px;background:#fff4d9;color:#85621b}.tag.done{background:#e8f6ef;color:#26734e}.hidden{display:none!important}.notice{background:#fff8e8;border:1px solid #f2dfb4;padding:13px;border-radius:14px;color:#735c2a;font-size:13px}.footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--navy);color:white;padding:12px 18px;border-radius:13px;box-shadow:var(--shadow);display:none;z-index:9}.modalback{position:fixed;inset:0;background:#102d3d88;display:none;place-items:center;padding:18px;z-index:8}.modal{background:white;border-radius:20px;padding:22px;max-width:430px;width:100%}.modal h3{margin-top:0;color:var(--navy)}.modal button{margin-top:12px;background:var(--navy);color:white;padding:10px 15px;border-radius:10px}
+@media(max-width:800px){.shell{padding:12px}.hero{grid-template-columns:1fr;padding:22px}.hero-art{display:none}.layout{grid-template-columns:1fr}.sidebar{position:static;display:flex;overflow:auto;gap:4px;padding:8px}.navbtn{white-space:nowrap;width:auto;padding:9px 11px}.navbtn span{width:auto}.side-note{display:none}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.top{padding:12px}.top-actions .pill{display:none}}
+@media(max-width:480px){.brand h1{font-size:16px}.brand small{font-size:10px}.role{font-size:12px;padding:7px}.cards{grid-template-columns:1fr 1fr;gap:9px}.feature{padding:13px;min-height:130px}.two{grid-template-columns:1fr}.emotion-grid,.need-grid,.sign-grid{grid-template-columns:repeat(2,1fr)}.panel{padding:16px}.welcome h2{font-size:21px}.stats{grid-template-columns:1fr 1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top">
+ <div class="brand"><div class="logo">✋</div><div><h1>لكل طفل صوت</h1><small>التواصل حق… والتعبير قوة</small></div></div>
+ <div class="top-actions"><span class="pill">نموذج تجريبي تفاعلي</span><select id="role" class="role" aria-label="اختيار نوع الحساب"><option value="child">واجهة الطفل</option><option value="family">واجهة الأسرة</option><option value="teacher">واجهة المعلم</option></select></div>
+</header>
+<section class="hero"><div><span class="pill">مساحة آمنة للتواصل</span><h2>لكل طفل طريقة يعبر بها…<br>ونحن هنا لنفهمه.</h2><p>منصة تجريبية تساعد الأطفال الصم وضعاف السمع على التعبير بالصور والرموز، والتعلم بلغة الإشارة، ومشاركة ما يريدون مع الأشخاص الموثوقين.</p><button class="btn gold" onclick="showPage('say')">ابدأ بالتعبير ←</button> <button class="btn light" onclick="showPage('signs')">استكشف الإشارات</button></div><div class="hero-art">🧒🏻 🤟 🧒🏽</div></section>
+<div class="layout">
+<aside class="sidebar" aria-label="التنقل">
+ <button class="navbtn active" data-page="home" onclick="showPage('home')"><span>⌂</span> الرئيسية</button>
+ <button class="navbtn" data-page="signs" onclick="showPage('signs')"><span>🤟</span> تحدث بإشارتي</button>
+ <button class="navbtn" data-page="feelings" onclick="showPage('feelings')"><span>💗</span> مشاعري</button>
+ <button class="navbtn" data-page="say" onclick="showPage('say')"><span>💬</span> أريد أن أقول</button>
+ <button class="navbtn" data-page="assistant" onclick="showPage('assistant')"><span>✨</span> المساعد الذكي</button>
+ <button class="navbtn" data-page="help" onclick="showPage('help')"><span>🆘</span> أحتاج مساعدة</button>
+ <button class="navbtn" data-page="stories" onclick="showPage('stories')"><span>🌟</span> مواهبي وإنجازاتي</button>
+ <button class="navbtn" data-page="impact" onclick="showPage('impact')"><span>📊</span> أثر المنصة</button>
+ <button class="navbtn" data-page="learn" onclick="showPage('learn')"><span>🧩</span> نتعلم ونلعب</button>
+ <button class="navbtn" data-page="family" onclick="showPage('family')"><span>👨‍👩‍👧</span> الأسرة</button>
+ <button class="navbtn" data-page="teacher" onclick="showPage('teacher')"><span>🎓</span> المعلم</button>
+ <button class="navbtn" data-page="privacy" onclick="showPage('privacy')"><span>🔒</span> الخصوصية والحماية</button>
+ <div class="side-note">🔒 خصوصيتك مهمة. هذه نسخة تجريبية ببيانات وهمية ولا ترسل رسائل إلى جهة حقيقية.</div>
+</aside>
+<main class="content">
+<section id="page-home" class="page">
+ <div class="panel"><div class="welcome"><div><h2>أهلًا بك في مساحتك 💛</h2><div class="muted">اختر الطريقة التي تناسبك للتعبير والتعلّم.</div></div><span class="pill">أنا أستطيع</span></div>
+ <div class="cards">
+  <button class="feature blue" onclick="showPage('signs')"><span class="ico">🤟</span><h3>تحدث بإشارتي</h3><p>تعرّف على مفردات من لغة الإشارة.</p></button>
+  <button class="feature pink" onclick="showPage('feelings')"><span class="ico">💗</span><h3>مشاعري</h3><p>اختر الصورة التي تعبّر عن شعورك.</p></button>
+  <button class="feature green" onclick="showPage('say')"><span class="ico">💬</span><h3>أريد أن أقول</h3><p>كوّن رسالة بالصور والرموز.</p></button>
+  <button class="feature yellow" onclick="showPage('learn')"><span class="ico">🧩</span><h3>نتعلم ونلعب</h3><p>أنشطة قصيرة وممتعة.</p></button>
+  <button class="feature purple" onclick="showPage('family')"><span class="ico">👨‍👩‍👧</span><h3>عائلتي</h3><p>مساحة الأسرة ومتابعة المشاركة.</p></button>
+  <button class="feature teal" onclick="showPage('teacher')"><span class="ico">🎓</span><h3>مدرستي</h3><p>مساحة المعلم والأنشطة التعليمية.</p></button>
+ </div></div>
+ <div class="panel"><h3 class="section-title">رسالة ترحيب</h3><p class="muted">أنت مهم، ورأيك مهم. يمكنك التعبير بالكلمات أو الصور أو لغة الإشارة، وبالطريقة التي تناسبك.</p></div>
+</section>
+<section id="page-signs" class="page hidden"><div class="panel"><h2 class="section-title">تحدث بإشارتي 🤟</h2><p class="muted">مكتبة توضيحية أولية. الرموز أدناه تمثل موضوعات للتعلّم وليست بديلًا عن فيديوهات الإشارة السعودية المعتمدة.</p><div class="sign-grid">
+ <div class="sign-card"><div class="hand">👋</div><b>مرحبًا</b><small>تحية</small></div><div class="sign-card"><div class="hand">🙏</div><b>شكرًا</b><small>تواصل يومي</small></div><div class="sign-card"><div class="hand">🆘</div><b>مساعدة</b><small>طلب دعم</small></div><div class="sign-card"><div class="hand">💧</div><b>ماء</b><small>احتياج يومي</small></div><div class="sign-card"><div class="hand">🏠</div><b>المنزل</b><small>أماكن</small></div><div class="sign-card"><div class="hand">❤️</div><b>أحبك</b><small>مشاعر</small></div>
+ </div><div class="notice" style="margin-top:15px">يلزم في النسخة المعتمدة إضافة فيديوهات بلغة الإشارة السعودية يراجعها مترجمون معتمدون وأشخاص صم، مع مراعاة اختلافات الإشارات والسياق.</div></div></section>
+<section id="page-feelings" class="page hidden"><div class="panel"><h2 class="section-title">كيف تشعر اليوم؟ 💗</h2><p class="muted">اختر الصورة الأقرب لشعورك. يمكنك تغيير اختيارك في أي وقت.</p><div class="emotion-grid" id="emotionGrid">
+ <button class="choice" onclick="selectChoice(this,'سعيد')"><span class="big">😊</span><strong>سعيد</strong></button><button class="choice" onclick="selectChoice(this,'حزين')"><span class="big">😢</span><strong>حزين</strong></button><button class="choice" onclick="selectChoice(this,'خائف')"><span class="big">😟</span><strong>خائف</strong></button><button class="choice" onclick="selectChoice(this,'غاضب')"><span class="big">😠</span><strong>غاضب</strong></button><button class="choice" onclick="selectChoice(this,'متعب')"><span class="big">😴</span><strong>متعب</strong></button><button class="choice" onclick="selectChoice(this,'مرتاح')"><span class="big">😌</span><strong>مرتاح</strong></button>
+ </div><div class="message"><div><strong id="feelingText">لم تختر شعورًا بعد</strong><div class="muted">يمكنك مشاركة اختيارك مع شخص موثوق.</div></div><button onclick="shareFeeling()">مشاركة اختياري</button></div></div></section>
+<section id="page-say" class="page hidden"><div class="panel"><h2 class="section-title">أريد أن أقول 💬</h2><p class="muted">اختر ما تريد قوله. ستظهر لك رسالة يمكنك مراجعتها قبل مشاركتها.</p><div class="need-grid" id="needGrid">
+ <button class="choice" onclick="toggleNeed(this,'أحتاج إلى المساعدة')"><span class="big">🆘</span><strong>أحتاج مساعدة</strong></button><button class="choice" onclick="toggleNeed(this,'أريد الماء')"><span class="big">💧</span><strong>أريد الماء</strong></button><button class="choice" onclick="toggleNeed(this,'أشعر بالألم')"><span class="big">🩹</span><strong>أشعر بالألم</strong></button><button class="choice" onclick="toggleNeed(this,'أريد استراحة')"><span class="big">🌿</span><strong>أريد استراحة</strong></button><button class="choice" onclick="toggleNeed(this,'أريد التحدث مع معلمي')"><span class="big">🎓</span><strong>أريد معلمي</strong></button><button class="choice" onclick="toggleNeed(this,'أريد الذهاب إلى المنزل')"><span class="big">🏠</span><strong>أريد المنزل</strong></button><button class="choice" onclick="toggleNeed(this,'لا أشعر بالراحة')"><span class="big">🙁</span><strong>لست مرتاحًا</strong></button><button class="choice" onclick="toggleNeed(this,'أريد أن أتحدث مع أسرتي')"><span class="big">👨‍👩‍👧</span><strong>أريد أسرتي</strong></button><button class="choice" onclick="toggleNeed(this,'أريد أن أشرح شيئًا')"><span class="big">🗨️</span><strong>أريد أن أشرح</strong></button>
+ </div><div class="message"><div><strong>رسالتي:</strong><div id="messageText" class="muted">اختر عبارة أو أكثر لتكوين رسالتك.</div></div><button onclick="sendMessage()">مراجعة المشاركة</button></div></div></section>
+<section id="page-assistant" class="page hidden">
+ <div class="panel">
+  <span class="pill">مساعد تواصل تجريبي</span>
+  <h2 class="section-title" style="margin-top:10px">✨ مساعدي «افهمني»</h2>
+  <p class="muted">يساعدك على اختيار صور وكلمات لتكوين رسالة واضحة. لا تحتاج إلى كتابة جملة كاملة؛ اختر ما يناسبك.</p>
+  <div class="notice">هذا نموذج تجريبي يعمل باقتراحات جاهزة داخل الصفحة، وليس ذكاءً اصطناعيًا متصلًا أو مترجمًا للغة الإشارة. لا تكتب اسمك أو معلوماتك الخاصة.</div>
+  <h3 style="color:var(--navy);margin-bottom:6px">ماذا تريد أن تخبرنا؟</h3>
+  <div class="need-grid" id="assistantIntent">
+   <button class="choice" onclick="assistantPick(this,'أحتاج مساعدة')"><span class="big">🆘</span><strong>أحتاج مساعدة</strong></button>
+   <button class="choice" onclick="assistantPick(this,'أشعر بألم')"><span class="big">🩹</span><strong>أشعر بألم</strong></button>
+   <button class="choice" onclick="assistantPick(this,'أريد استراحة')"><span class="big">🌿</span><strong>أريد استراحة</strong></button>
+   <button class="choice" onclick="assistantPick(this,'أريد أن أتواصل مع أسرتي')"><span class="big">👨‍👩‍👧</span><strong>أريد أسرتي</strong></button>
+   <button class="choice" onclick="assistantPick(this,'لا أشعر بالأمان')"><span class="big">🛡️</span><strong>لا أشعر بالأمان</strong></button>
+   <button class="choice" onclick="assistantPick(this,'أريد أن أتعلم')"><span class="big">📚</span><strong>أريد أن أتعلم</strong></button>
+  </div>
+  <h3 style="color:var(--navy);margin-bottom:6px">أضف تفاصيل إذا رغبت</h3>
+  <div class="need-grid" id="assistantDetails">
+   <button class="choice" onclick="assistantDetail(this,'الآن')"><span class="big">⏰</span><strong>الآن</strong></button>
+   <button class="choice" onclick="assistantDetail(this,'لاحقًا')"><span class="big">🕒</span><strong>لاحقًا</strong></button>
+   <button class="choice" onclick="assistantDetail(this,'في المنزل')"><span class="big">🏠</span><strong>في المنزل</strong></button>
+   <button class="choice" onclick="assistantDetail(this,'في المدرسة')"><span class="big">🏫</span><strong>في المدرسة</strong></button>
+   <button class="choice" onclick="assistantDetail(this,'مع المعلم')"><span class="big">🎓</span><strong>مع المعلم</strong></button>
+   <button class="choice" onclick="assistantDetail(this,'مع أسرتي')"><span class="big">💛</span><strong>مع أسرتي</strong></button>
+  </div>
+  <div class="message" style="display:block"><strong>رسالتي المقترحة</strong>
+   <p id="assistantOutput" style="margin:8px 0;color:var(--navy)">اختر عبارة لتظهر رسالتك هنا.</p>
+   <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <button onclick="assistantReadBack()" style="background:var(--teal);color:#123;padding:9px 13px;border-radius:10px">راجع الرسالة</button>
+    <button onclick="assistantShare()" style="background:var(--navy);color:white;padding:9px 13px;border-radius:10px">مراجعة المشاركة</button>
+    <button onclick="assistantReset()" style="background:#eaf0f3;color:var(--navy);padding:9px 13px;border-radius:10px">ابدأ من جديد</button>
+   </div>
+  </div>
+ </div>
+ <div class="panel"><h3 class="section-title">كيف يساعدني «افهمني»؟</h3><div class="cards">
+  <div class="feature blue"><span class="ico">🧩</span><h3>يبسّط الرسالة</h3><p>يعرض عبارة قصيرة وواضحة من اختياراتك.</p></div>
+  <div class="feature pink"><span class="ico">👀</span><h3>يدعم التواصل البصري</h3><p>يعتمد على الصور والرموز مع النص.</p></div>
+  <div class="feature green"><span class="ico">🤝</span><h3>يحترم اختيارك</h3><p>أنت من يراجع الرسالة ويقرر مشاركتها.</p></div>
+ </div><div class="notice" style="margin-top:15px">إذا كنت في خطر أو تحتاج مساعدة عاجلة، أخبر شخصًا بالغًا موثوقًا قريبًا منك فورًا. هذا النموذج لا يرسل تنبيهًا حقيقيًا ولا يطلب النجدة تلقائيًا.</div></div>
+</section>
+<section id="page-learn" class="page hidden"><div class="panel"><h2 class="section-title">نتعلم ونلعب 🧩</h2><p class="muted">أنشطة تجريبية قصيرة. يمكن تطويرها لاحقًا وفق عمر الطفل ومستواه اللغوي.</p>
+ <div class="lesson"><div><b>مطابقة الصورة بالكلمة</b><div class="muted">تعرّف على مفردات الحياة اليومية.</div><div class="progress"><i style="width:35%"></i></div></div><button onclick="quiz()">ابدأ النشاط</button></div>
+ <div class="lesson"><div><b>مشاعر وألوان</b><div class="muted">اربط بين الصورة والشعور.</div><div class="progress"><i style="width:62%"></i></div></div><button onclick="toast('تم فتح نشاط المشاعر التجريبي')">استكشاف</button></div>
+ <div class="lesson"><div><b>مفردات الإشارة</b><div class="muted">تعلم كلمات جديدة من مكتبة الإشارة.</div><div class="progress"><i style="width:20%"></i></div></div><button onclick="showPage('signs')">تعلّم</button></div></div></section>
+<section id="page-family" class="page hidden"><div class="panel"><h2 class="section-title">مساحة الأسرة 👨‍👩‍👧</h2><p class="muted">نموذج لوحة ولي الأمر لمتابعة ما يختار الطفل مشاركته فقط.</p><div class="stats"><div class="stat"><b id="familyShares">0</b><small>مشاركات تجريبية</small></div><div class="stat"><b>3</b><small>أنشطة مقترحة</small></div><div class="stat"><b>—</b><small>تقدم الطفل</small></div></div><h3>إرشادات للأسرة</h3><ul><li>امنح الطفل وقتًا كافيًا للتعبير.</li><li>انظر إلى الطفل أثناء التواصل، ولا تتحدث نيابة عنه.</li><li>استخدم الوسيلة التي يفضلها الطفل.</li><li>تعلّموا مفردات الإشارة معًا من مصادر موثوقة.</li></ul><div class="notice">في النسخة الفعلية، تحتاج هذه اللوحة إلى حساب ولي أمر موثّق وصلاحيات واضحة وموافقة مناسبة.</div></div></section>
+<section id="page-teacher" class="page hidden"><div class="panel"><h2 class="section-title">مساحة المعلم 🎓</h2><p class="muted">لوحة توضيحية لإدارة الأنشطة ومتابعة استجابات الأطفال دون عرض بيانات شخصية.</p><div class="stats"><div class="stat"><b>8</b><small>أنشطة تعليمية</small></div><div class="stat"><b id="teacherShares">0</b><small>مشاركات تجريبية</small></div><div class="stat"><b>4</b><small>موضوعات تعليمية</small></div></div><h3>أنشطة مقترحة</h3><table class="table"><thead><tr><th>النشاط</th><th>المجال</th><th>الحالة</th></tr></thead><tbody><tr><td>مفردات الصف</td><td>لغة وتواصل</td><td><span class="tag done">متاح</span></td></tr><tr><td>التعبير عن المشاعر</td><td>اجتماعي</td><td><span class="tag done">متاح</span></td></tr><tr><td>طلب المساعدة</td><td>مهارات حياتية</td><td><span class="tag">قيد الإعداد</span></td></tr></tbody></table><div class="notice">لا تُعد هذه اللوحة سجلًا تعليميًا حقيقيًا؛ يلزم ربطها بنظام آمن بعد اعتماد سياسة البيانات ومراجعة المختصين.</div></div></section>
+</main></div>
+<div class="footer">لكل طفل صوت © نموذج أولي تجريبي · لا تُدخل بيانات شخصية أو معلومات صحية حقيقية في هذه النسخة.</div>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<div id="modalback" class="modalback"><div class="modal"><h3>مراجعة رسالتك</h3><p id="modaltext"></p><p class="muted">هذه نسخة تجريبية؛ لن تُرسل الرسالة إلى شخص أو جهة حقيقية.</p><button onclick="confirmDemo()">تأكيد تجريبي</button> <button onclick="closeModal()" style="background:#eaf0f3;color:#173b59">رجوع</button></div></div>
+
+<section id="page-help" class="page hidden">
+ <div class="panel">
+  <span class="pill">مساندة وتواصل آمن</span><h2 class="section-title" style="margin-top:10px">🆘 أحتاج مساعدة</h2>
+  <p class="muted">اختر نوع المساعدة، ثم اختر الشخص الموثوق الذي تريد إخباره. هذه تجربة توضيحية فقط ولا ترسل تنبيهًا حقيقيًا.</p>
+  <div class="need-grid">
+   <button class="choice" onclick="helpSelect(this,'أحتاج مساعدة الآن')"><span class="big">🆘</span><strong>أحتاج مساعدة الآن</strong></button>
+   <button class="choice" onclick="helpSelect(this,'أشعر أنني غير آمن')"><span class="big">🛡️</span><strong>لا أشعر بالأمان</strong></button>
+   <button class="choice" onclick="helpSelect(this,'أشعر بألم')"><span class="big">🩹</span><strong>أشعر بألم</strong></button>
+   <button class="choice" onclick="helpSelect(this,'أريد التحدث مع شخص أثق به')"><span class="big">🤝</span><strong>أريد شخصًا أثق به</strong></button>
+  </div>
+  <label for="trustedPerson"><strong>من الشخص الذي تريد إخباره؟</strong></label>
+  <select id="trustedPerson" class="role" style="display:block;margin:10px 0;width:100%"><option>ولي أمري</option><option>معلمي</option><option>الأخصائي المسؤول</option></select>
+  <div class="notice">إذا كنت في خطر الآن، اقترب من شخص بالغ موثوق موجود بالقرب منك واطلب منه المساعدة فورًا. لا تنتظر استجابة هذا النموذج.</div>
+  <button class="btn gold" onclick="previewHelp()">مراجعة رسالة المساعدة</button>
+ </div>
+</section>
+<section id="page-stories" class="page hidden">
+ <div class="panel"><span class="pill">مساحة إيجابية وخاصة</span><h2 class="section-title" style="margin-top:10px">🌟 مواهبي وإنجازاتي</h2>
+ <p class="muted">مساحة لتقدير مهارات الطفل واهتماماته. لا تُنشر المشاركات للعامة في هذا النموذج.</p>
+ <div class="cards">
+  <div class="feature blue"><span class="ico">🎨</span><h3>الرسم والإبداع</h3><p>أفكار وأعمال فنية يختار الطفل مشاركتها مع أسرته.</p></div>
+  <div class="feature pink"><span class="ico">📚</span><h3>ما تعلمته</h3><p>كلمات أو إشارات أو مهارات جديدة.</p></div>
+  <div class="feature green"><span class="ico">🏅</span><h3>إنجازاتي</h3><p>احتفل بخطواتك الصغيرة والكبيرة.</p></div>
+ </div>
+ <label for="achievement"><strong>اكتب إنجازًا تريد الاحتفاظ به في العرض التجريبي</strong></label>
+ <input id="achievement" class="role" style="display:block;width:100%;margin:10px 0" placeholder="مثال: تعلمت خمس كلمات جديدة">
+ <button class="btn gold" onclick="saveAchievement()">إضافة إنجاز تجريبي</button><p id="achievementList" class="muted"></p>
+ </div>
+</section>
+<section id="page-impact" class="page hidden">
+ <div class="panel"><span class="pill">مؤشرات توضيحية</span><h2 class="section-title" style="margin-top:10px">📊 أثر المنصة</h2>
+ <p class="muted">هذه مؤشرات عرض تجريبي وليست نتائج حقيقية أو بيانات مستفيدين.</p>
+ <div class="stats">
+  <div class="stat"><strong id="impactShares">0</strong><span>رسائل تجريبية</span></div>
+  <div class="stat"><strong id="impactAchievements">0</strong><span>إنجازات تجريبية</span></div>
+  <div class="stat"><strong>—</strong><span>رضا الأسر (بانتظار القياس)</span></div>
+ </div>
+ <h3 class="section-title" style="margin-top:20px">كيف نقيس الأثر عند التجربة الميدانية؟</h3>
+ <ul><li>مدى قدرة الطفل على إتمام مهمة تواصل دون مساعدة.</li><li>وضوح الرسالة لدى الأسرة أو المعلم.</li><li>رضا الأطفال والأسر والمعلمين.</li><li>سرعة متابعة طلبات المساعدة وفق بروتوكول الجهة.</li><li>ملاحظات سهولة الوصول وملاءمة الواجهة.</li></ul>
+ </div>
+</section>
+<section id="page-privacy" class="page hidden">
+ <div class="panel"><h2 class="section-title">🔒 الخصوصية وإعدادات الوصول</h2>
+ <p class="muted">هذه ضوابط مقترحة يجب تنفيذها تقنيًا قبل استخدام بيانات حقيقية.</p>
+ <div class="notice">لا ترفع صور الأطفال أو فيديوهات الإشارة أو معلوماتهم الصحية إلى نسخة العرض. لا توجد حاليًا قاعدة بيانات أو حسابات فعلية.</div>
+ <ul><li>موافقة ولي الأمر ومراعاة موافقة الطفل المناسبة لعمره.</li><li>صلاحيات منفصلة للطفل والأسرة والمعلم والمختص.</li><li>عدم إتاحة الملفات أو الرسائل للعامة.</li><li>تحديد مدة الاحتفاظ بالبيانات وآلية حذفها.</li><li>تشفير البيانات أثناء النقل والتخزين وسجل وصول للمختصين.</li><li>بروتوكول حماية وإحالة واضح عند وجود إفصاح عن خطر أو إساءة.</li></ul>
+ </div>
+</section>
+<script>
+let selectedFeeling='',needs=[],shares=0,assistantMain='',assistantExtra='';
+function showPage(name){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById('page-'+name).classList.remove('hidden');document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===name));window.scrollTo({top:0,behavior:'smooth'});}
+document.getElementById('role').addEventListener('change',e=>{let v=e.target.value;if(v==='child')showPage('home');if(v==='family')showPage('family');if(v==='teacher')showPage('teacher');});
+function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2600)}
+function selectChoice(el,value){document.querySelectorAll('#emotionGrid .choice').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');selectedFeeling=value;document.getElementById('feelingText').textContent='أشعر أنني: '+value;}
+function shareFeeling(){if(!selectedFeeling){toast('اختر شعورك أولًا');return}document.getElementById('modaltext').textContent='أريد مشاركة شعوري: '+selectedFeeling;document.getElementById('modalback').style.display='grid';window.pending='شعوري: '+selectedFeeling}
+function toggleNeed(el,value){el.classList.toggle('selected');if(needs.includes(value))needs=needs.filter(x=>x!==value);else needs.push(value);document.getElementById('messageText').textContent=needs.length?needs.join('، '):'اختر عبارة أو أكثر لتكوين رسالتك.'}
+function sendMessage(){if(!needs.length){toast('اختر عبارة واحدة على الأقل');return}document.getElementById('modaltext').textContent=needs.join('، ');document.getElementById('modalback').style.display='grid';window.pending=needs.join('، ')}
+function closeModal(){document.getElementById('modalback').style.display='none'}
+function confirmDemo(){shares++;document.getElementById('familyShares').textContent=shares;document.getElementById('teacherShares').textContent=shares;let m=document.getElementById('impactShares');if(m)m.textContent=shares;closeModal();toast('تم حفظ المشاركة داخل هذا العرض التجريبي فقط');}
+
+function assistantPick(el,value){document.querySelectorAll('#assistantIntent .choice').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');assistantMain=value;assistantUpdate()}
+function assistantDetail(el,value){document.querySelectorAll('#assistantDetails .choice').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');assistantExtra=value;assistantUpdate()}
+function assistantUpdate(){document.getElementById('assistantOutput').textContent=(assistantMain||'')+(assistantExtra?(assistantMain?' — ':'')+assistantExtra:'')||'اختر عبارة لتظهر رسالتك هنا.'}
+function assistantReadBack(){if(!assistantMain){toast('اختر ما تريد قوله أولًا');return}toast('راجع رسالتك: '+assistantMain+(assistantExtra?'، '+assistantExtra:''))}
+function assistantShare(){if(!assistantMain){toast('اختر عبارة لتكوين رسالتك');return}window.pending=assistantMain+(assistantExtra?' — '+assistantExtra:'');document.getElementById('modaltext').textContent=window.pending;document.getElementById('modalback').style.display='grid'}
+function assistantReset(){assistantMain='';assistantExtra='';document.querySelectorAll('#assistantIntent .choice,#assistantDetails .choice').forEach(x=>x.classList.remove('selected'));assistantUpdate()}
+
+function quiz(){let a=prompt('نشاط تجريبي: أي رمز يعبّر عن الماء؟ اكتب: قطرة أو منزل');if(a===null)return;if(a.trim()==='قطرة')toast('أحسنت! إجابة صحيحة 💧');else toast('حاول مرة أخرى: ابحث عن رمز قطرة الماء 💧')}
+
+let helpChoice='',achievementCount=0;
+function helpSelect(el,value){
+ document.querySelectorAll('#page-help .choice').forEach(x=>x.classList.remove('selected'));
+ el.classList.add('selected');helpChoice=value;
+}
+function previewHelp(){
+ if(!helpChoice){toast('اختر نوع المساعدة أولًا');return}
+ const person=document.getElementById('trustedPerson').value;
+ window.pending=helpChoice+' — إلى: '+person;
+ document.getElementById('modaltext').textContent=window.pending;
+ document.getElementById('modalback').style.display='grid';
+}
+function saveAchievement(){
+ const v=document.getElementById('achievement').value.trim();
+ if(!v){toast('اكتب إنجازك أولًا');return}
+ const p=document.getElementById('achievementList');
+ const item=document.createElement('div');item.textContent='🌟 '+v;p.appendChild(item);
+ document.getElementById('achievement').value='';
+ achievementCount++;
+ document.getElementById('impactAchievements').textContent=achievementCount;
+ toast('أُضيف الإنجاز إلى العرض التجريبي');
+}
+</script>
+</body></html>
